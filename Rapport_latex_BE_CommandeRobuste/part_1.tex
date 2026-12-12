@@ -1,0 +1,33 @@
+Dans ce premier chapitre, je vais présenter\ldots
+
+\section{Sous-partie 1}
+
+Comme indiqué sur la figure \ref{ref_image}\ldots \\
+
+On va donc se baser sur la Clean Architecture, telle que définie dans \emph{Clean Architecture: A Craftsman's Guide to Software Structure and Design} par Robert C. \textsc{Martin} \cite{clean_architecture}\ldots
+
+\begin{figure}[H]
+   \caption{Description de l'image}
+   %\centering\includegraphics[width=0.7\columnwidth]{images/xxx}
+   \label{ref_image}
+\end{figure}
+
+\section{Sous-partie 2}
+
+
+La table \texttt{book} contient les champs ci-dessous:
+\begin{description}
+\item [id] identifiant du livre dans la base
+\item [title] titre du livre
+\item [author] auteur du livre
+\end{description}
+
+
+que l'on retrouve ensuite dans le JSON généré:
+\begin{minted}[breaklines]{json}
+{
+  "id": 42,
+  "title": "Le Guide du voyageur galactique",
+  "author": "Douglas Adams"
+}
+\end{minted}

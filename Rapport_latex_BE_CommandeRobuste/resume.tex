@@ -1,0 +1,21 @@
+% Le 4ème de couverture (page au dos du rapport) comporte deux résumés (français et anglais) d'une demi-page chacun.
+\cleardoublepage % Forcer une nouvelle page paire
+
+\newgeometry{top=17mm, left=20mm,right=35mm}
+\thispagestyle{empty}% pour une page sans en-tête ni pieds de page
+\begin{minipage}{\columnwidth}
+% résumé en français
+\begin{resume}{Résumé}
+
+\end{resume}
+
+\selectlanguage{english}% pour une typographie anglaise
+\begin{resume}{Abstract}
+%résumé en anglais
+\end{resume}
+\selectlanguage{french}% on n'oublie pas de repasser en langue française.
+\end{minipage}
+\cleardoublepage % Forcer une nouvelle page paire
+
+% Le reste du document
+
